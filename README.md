@@ -1,6 +1,6 @@
 ### 소개
 
-안녕하세요 :) **Bank-end 개발자 정찬환**입니다. 👉 **[블로그](https://velog.io/@chanhoan/posts),**
+안녕하세요 :) **Back-end 개발자 정찬환**입니다. 👉 **[이력서](https://chanhoan.github.io/resume), [포트폴리오](https://chanhoan.github.io/portfolio), [블로그](https://velog.io/@chanhoan/posts)**
 
 <br>
 
